@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite both the paper and this deposit."
+title: "SECdin: Code and Data for the Dynamic Specific Energy Consumption Indicator"
+abstract: >-
+  Reproducibility package for the Dynamic Specific Energy Consumption
+  (SECdin), a state-decomposed energy efficiency indicator for Industry 4.0.
+  Contains the discrete-event simulation engine of a serial three-station
+  manufacturing cell, the analysis scripts that generate every table and
+  statistical test in the paper, the figure generation scripts, and the raw
+  per-replication results. All results are reproducible from fixed seeds.
+type: software
+authors:
+  - family-names: "Neves de Oliveira"
+    given-names: "Celio"
+    affiliation: "Amazonas State University (UEA), Manaus, AM, Brazil"
+    email: "cndo.eng22@uea.edu.br"
+    orcid: "https://orcid.org/0009-0008-1965-6874"
+  - family-names: "Gondres Torne"
+    given-names: "Israel"
+    affiliation: "Amazonas State University (UEA), Manaus, AM, Brazil"
+    email: "itorne@uea.edu.br"
+    orcid: "https://orcid.org/0000-0002-1267-1878"
+keywords:
+  - Industry 4.0
+  - energy efficiency
+  - Internet of Things
+  - discrete-event simulation
+  - energy management
+  - specific energy consumption
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-26"
+references:
+  - type: conference-paper
+    title: >-
+      Analysis of Energy Efficiency Indicators in the Context of Industry 4.0:
+      A Dynamic, State-Decomposed IoT Indicator
+    authors:
+      - family-names: "Neves de Oliveira"
+        given-names: "Celio"
+      - family-names: "Gondres Torne"
+        given-names: "Israel"
+    collection-title: "Proceedings"
+    conference:
+      name: "1st International Online Conference on Technologies (IOCTe2026)"
+    year: 2026
+    # doi: "10.3390/..."   # TODO: preencher apos a publicacao

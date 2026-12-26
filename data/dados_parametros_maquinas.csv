@@ -1,0 +1,4 @@
+Maquina,P_op_kW,P_std_kW,P_eco_kW,ciclo_s
+M1 - Corte,15.0,5.0,0.5,120
+M2 - Solda,22.0,8.0,0.5,180
+M3 - Acabamento,10.0,2.0,0.5,90

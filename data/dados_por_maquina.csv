@@ -1,0 +1,10 @@
+Maquina,Cenario,E_media_kWh,Comutacoes_media,pecas
+M1 - Corte,A,79.5222,0.0,119
+M1 - Corte,B,65.2804,93.7,119
+M1 - Corte,C,66.3930,86.3,119
+M2 - Solda,A,146.3667,0.0,118
+M2 - Solda,B,133.8717,48.2,118
+M2 - Solda,C,133.2705,50.2,118
+M3 - Acabamento,A,39.4733,0.0,117
+M3 - Acabamento,B,33.3534,118.3,117
+M3 - Acabamento,C,36.9392,47.7,117
