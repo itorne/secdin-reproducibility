@@ -1,0 +1,32 @@
+{
+  "title": "SECdin: Code and Data for the Dynamic Specific Energy Consumption Indicator",
+  "upload_type": "software",
+  "description": "<p>Reproducibility package for the paper <em>Analysis of Energy Efficiency Indicators in the Context of Industry 4.0: A Dynamic, State-Decomposed IoT Indicator</em>, presented at the 1st International Online Conference on Technologies (IOCTe2026).</p><p>The Dynamic Specific Energy Consumption (SEC<sub>din</sub>) decomposes each asset's consumption into operation, standby and low-power terms, so that waste is attributed to the machine state that produced it. Its standby term parameterises a per-machine low-power switching threshold.</p><p>This deposit contains the discrete-event simulation engine of a serial three-station manufacturing cell, the analysis scripts that generate every table and statistical test in the paper, the figure generation scripts, and the raw per-replication results. Data are entirely synthetic and produced from fixed seeds (1-30), so any run reproduces the published numbers exactly: a 12.38% consumption reduction in the reference case (32.86 kWh per shift, p &lt; 0.001), scaling from 2.22% to 47.80% with idleness, and a 29.2% reduction in switchings under indicator-guided control.</p><p>Code is released under the MIT Licence; data and figures under CC BY 4.0.</p>",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Neves de Oliveira, Celio",
+      "affiliation": "Amazonas State University (UEA), Manaus, AM, Brazil",
+      "orcid": "0009-0008-1965-6874"
+    },
+    {
+      "name": "Gondres Torne, Israel",
+      "affiliation": "Amazonas State University (UEA), Manaus, AM, Brazil",
+      "orcid": "0000-0002-1267-1878"
+    }
+  ],
+  "keywords": [
+    "Industry 4.0",
+    "energy efficiency",
+    "Internet of Things",
+    "discrete-event simulation",
+    "energy management",
+    "specific energy consumption",
+    "reproducibility"
+  ],
+  "grants": [],
+  "notes": "Funded by the Amazonas State Research Support Foundation (FAPEAM) through the Scientific Initiation Support Program (PAIC)."
+}
+ 
